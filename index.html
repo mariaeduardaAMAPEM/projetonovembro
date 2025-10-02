@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle de Produtos</title>
+  <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+  <div class="container">
+    <h1>Controle de Produtos</h1>
+
+    <section id="cadastroProduto">
+      <h2>Cadastrar  Produto</h2>
+      <form id="formProduto">
+        <input type="hidden" id="produtoId"> 
+        <input type="text" id="nomeProduto" placeholder="Nome do produto" required>
+        <input type="text" id="descProduto" placeholder="Descrição">
+        <input type="number" id="precoProduto" placeholder="Preço" required>
+        <input type="number" id="qtdeProduto" placeholder="Quantidade" required>
+        <input type="text" id="categoriaProduto" placeholder="Categoria">
+        <button type="submit" id="btnCadastrar">Cadastrar Produto</button>
+        <p id="produtoMessage"></p>
+      </form>
+    </section>
+
+    <section id="produtosCadastrados">
+      <h2>Produtos Cadastrados</h2>
+      <table id="tabelaProdutos">
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Descrição</th>
+            <th>Preço</th>
+            <th>Quantidade</th>
+            <th>Categoria</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
